@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyle Elder</title>
+  <meta name="description" content="Kyle Elder leads technology and AI at US Alliance Group. Notes on merchant payments, applied AI, security, and building engineering teams.">
+  <meta name="theme-color" content="#f5f2eb">
+  <link rel="icon" href="assets/ke.png">
+  <link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="name" href="index.html">Kyle Elder</a>
+    <nav aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="assets/Kyle-Elder-Executive-Profile.pdf">Profile (PDF)</a>
+      <a href="https://www.linkedin.com/in/kyleelder1/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <section class="intro" aria-label="Introduction">
+    <div class="intro-copy">
+      <h1>Hi, I&rsquo;m Kyle. I lead technology and <em>AI</em> at US Alliance Group.</h1>
+      <p>I joined in 2018 as the company&rsquo;s only software developer. Since then I&rsquo;ve run development, then IT, then all of technology as CTO, and today I&rsquo;m Chief Information &amp; AI Officer.</p>
+      <p>Most of my work has been in merchant payments: the systems that get a merchant approved, process their transactions, and put the right amount in their bank account. Before fintech, I built software for Riverside County Superior Court and document-management tools at General Networks.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Now</dt><dd>Chief Information &amp; AI Officer and board member, US Alliance Group</dd></div>
+      <div><dt>Focus</dt><dd>Merchant payments, applied AI, security and compliance, engineering teams</dd></div>
+      <div><dt>Education</dt><dd>B.S. Computer Science, Cal State San Bernardino</dd></div>
+      <div class="actions"><a class="text-link" href="assets/Kyle-Elder-Executive-Profile.pdf" download>Download profile (PDF)</a><a class="text-link" href="https://www.linkedin.com/in/kyleelder1/">LinkedIn</a></div>
+    </dl>
+  </section>
+
+  <section class="numbers" aria-label="Career at a glance">
+    <p>At US Alliance Group, so far:</p>
+    <ul>
+      <li><strong>2018</strong><span>joined as the only software developer</span></li>
+      <li><strong>5 roles</strong><span>from developer to Chief Information &amp; AI Officer</span></li>
+      <li><strong>18 people</strong><span>led at peak, across six functions</span></li>
+    </ul>
+  </section>
+
+  <section class="section" id="work">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p>A few projects I&rsquo;m proud of, written up in a bit more detail.</p>
+    </div>
+    <ol class="work-list">
+      <li><a href="work/merchant-platform.html">
+        <span class="topic"><b>01</b>Payments engineering</span>
+        <div><h3>Building our merchant platform</h3><p>A CRM we built from scratch that follows each merchant from application through settlement and statements.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li><a href="work/ai-in-practice.html">
+        <span class="topic"><b>02</b>Applied AI</span>
+        <div><h3>Shipping a six-month upgrade in two</h3><p>Getting a legacy PHP upgrade approved, planned with AI, and shipped. Plus a Copilot assistant with real release checks.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li><a href="work/risk-and-assurance.html">
+        <span class="topic"><b>03</b>Risk &amp; governance</span>
+        <div><h3>Turning technology risk into decisions</h3><p>SOC 2, board reporting, and sponsor-bank diligence, and how each one shaped everyday work.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li><a href="work/developing-leaders.html">
+        <span class="topic"><b>04</b>Leadership</span>
+        <div><h3>Growing engineers into leaders</h3><p>An engineer&rsquo;s path to VP, a move into product, and a release process the team could count on.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li><a href="work/court-systems.html">
+        <span class="topic"><b>05</b>Public sector</span>
+        <div><h3>Letting on-call judges sign warrants from an iPad</h3><p>An after-hours warrant system I built at Riverside County Superior Court.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a></li>
+    </ol>
+  </section>
+</div>
+
+<section class="section flow-section" aria-labelledby="flow-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="flow-title">From a sale to a statement</h2>
+      <p>A lot of my hands-on engineering went into what happens after a card is run. Here&rsquo;s the path a transaction takes, and the parts I built along the way.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Import</h3><p>Processors sometimes revised a report after we&rsquo;d already imported it. Keeping their transaction IDs meant we could re-read the file, pick up new entries, and never count a sale twice.</p></li>
+      <li><h3>Calculate</h3><p>Per-item, percentage, minimum, and tiered fees. We tracked what was assessed separately from what was billed, so Accounting could explain any month-end charge.</p></li>
+      <li><h3>Fund</h3><p>I wrote the first ACH scheduler. Later, our engineering manager and I moved NACHA file generation, delivery checks, and exception alerts into the CRM.</p></li>
+      <li><h3>Reconcile</h3><p>Linked records let us trace a transaction through settlement and funding to the merchant&rsquo;s statement. I also proposed the held-funds ledger the team built for Accounting.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="section" id="experience">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <p>Five roles at one company, after a few years building software for a county court and an enterprise consultancy.</p>
+    </div>
+    <div class="org">
+      <div class="org-head"><h3>US Alliance Group</h3><p>2018 &ndash; now</p></div>
+      <ol class="roles">
+        <li><time>May 2026 &ndash; now</time><div><h4>Chief Information &amp; AI Officer</h4><p>Leading engineering, IT, and AI. Recent work includes a Copilot assistant for our CRM and a held-funds ledger proposed with Finance and released in August.</p></div></li>
+        <li><time>Jul 2024 &ndash; May 2026</time><div><h4>Chief Technology Officer</h4><p>Led technology across the merchant and lending businesses, including a gateway we acquired. Brought platform risks to the board and led the work behind our SOC 2 Type 2 report.</p></div></li>
+        <li><time>May 2021 &ndash; Jul 2024</time><div><h4>Director of IT &amp; Development</h4><p>Moved the company off FileMaker and onto our CRM, one department at a time. Developed our engineering managers and introduced release approvals in Azure DevOps.</p></div></li>
+        <li><time>Jan 2019 &ndash; May 2021</time><div><h4>Software Development Manager</h4><p>Hired engineers and grew the CRM I&rsquo;d started into a shared system for Sales, Underwriting, Boarding, and Accounting.</p></div></li>
+        <li><time>May 2018 &ndash; Jan 2019</time><div><h4>Software Developer</h4><p>Joined as the company&rsquo;s only software engineer and ended up owning payment ingestion and settlement.</p></div></li>
+      </ol>
+    </div>
+    <div class="org">
+      <div class="org-head"><h3>Before that</h3><p>2013 &ndash; 2018</p></div>
+      <ol class="roles">
+        <li><time>Jun 2015 &ndash; May 2018</time><div><h4>Application Developer, Riverside County Superior Court</h4><p>ASP.NET MVC applications for court departments, including electronic warrant signing for on-call judges.</p></div></li>
+        <li><time>Aug 2013 &ndash; Jun 2015</time><div><h4>Developer Consultant, General Networks Corporation</h4><p>Enterprise document management, DocuSign integration, and iPad access to documents.</p></div></li>
+      </ol>
+    </div>
+    <div class="education"><h3>Education</h3><p>B.S. in Computer Science, California State University, San Bernardino</p></div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="say">Want to talk payments, AI, or building teams? <a href="https://www.linkedin.com/in/kyleelder1/">Find me on LinkedIn.</a></p>
+    <div class="footer-bottom">
+      <span>Kyle Elder &middot; Southern California</span>
+      <span class="footer-links"><a href="index.html#work">Work</a><a href="index.html#experience">Experience</a><a href="https://www.linkedin.com/in/kyleelder1/">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

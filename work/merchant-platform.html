@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building our merchant platform | Kyle Elder</title>
+  <meta name="description" content="A CRM we built from scratch that follows each merchant from application through settlement and statements.">
+  <meta name="theme-color" content="#f5f2eb">
+  <link rel="icon" href="../assets/ke.png">
+  <link rel="preload" href="../assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="name" href="../index.html">Kyle Elder</a>
+    <nav aria-label="Main">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../assets/Kyle-Elder-Executive-Profile.pdf">Profile (PDF)</a>
+      <a href="https://www.linkedin.com/in/kyleelder1/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <section class="article-top">
+    <a class="back" href="../index.html#work">&larr; All work</a>
+    <div class="article-head">
+      <div><p class="topic">Payments engineering</p><h1>Building our merchant platform</h1></div>
+      <p class="stat"><strong>The 1st</strong><span>of the month, when reseller payouts can now go out</span></p>
+    </div>
+  </section>
+  <article class="article-body">
+    <div class="row"><div></div><div><p class="lead">When a merchant calls asking about a deposit, someone in Accounting has to explain how a day of sales turned into the amount that landed in their bank. The CRM we built lets them follow that question all the way back to the original transactions.</p></div></div>
+    <section class="row"><h2>Starting with the application</h2><div>
+<p>I started the CRM at US Alliance Group, and our engineering team built it from scratch. We began with the merchant application, because nearly everyone touches it. Sales submits it, Underwriting needs the signed documents and identity checks, and Boarding needs the approved details to set up the account. We sat down with each department so a single merchant record could carry the application through all three.</p>
+    </div></section>
+    <section class="row"><h2>Getting off FileMaker</h2><div>
+<p>FileMaker had supported the company for more than a decade, and even as the CRM grew, departments kept relying on it for parts of their day. I led the push to move those processes over. When a team told me they still needed FileMaker, I&rsquo;d sit down with their lead, figure out what people were actually doing in it, agree on what engineering needed to build, and set a date to switch.</p>
+<p>The CRM became the system people use all day for onboarding, and sponsor banks could review the merchants they&rsquo;d approved there. I built the payment ingestion and settlement pieces that tie each merchant record to its fees, funding, and statements.</p>
+    </div></section>
+    <section class="row"><h2>Re-importing without double counting</h2><div>
+<p>One processor would sometimes add transactions to a report after we&rsquo;d already imported it. I kept their transaction IDs so we could safely reprocess the file, catch the late entries, and not count anything twice.</p>
+<p>I also implemented the fee schedules: per-item, percentage, minimum, and tiered. For merchants billed at month-end, we tracked what was assessed separately from what was actually collected, because Accounting needed both numbers to explain a balance.</p>
+    </div></section>
+    <section class="row"><h2>Taking settlement off the evening shift</h2><div>
+<p>I designed and built the first ACH scheduler, along with its runner, logs, and alerts. Early on, I was there for the evening and Sunday submissions while we worked out the kinks. Later, our engineering manager and I moved NACHA file generation, bank delivery checks, and notifications into the CRM, and routine submissions stopped eating into our IT director&rsquo;s evenings.</p>
+<p>When Finance needed a way to reconcile merchant funds on hold, I proposed an auditable ledger to our CFO and VP of Engineering. The team launched it in August 2026, and our CFO and Director of Accounting have told us it saves them hours a day matching expected bank balances against our records.</p>
+    </div></section>
+    <section class="row"><h2>Reseller payouts on the first</h2><div>
+<p>The old residuals process took about 40 hours of work spread over three weeks. I designed its replacement and worked with Finance, Accounting, and Operations to clean up reseller pricing and decide who would keep it current. Now, once statements are generated, we can submit payouts on the first of the month.</p>
+    </div></section>
+    <div class="row"><div></div><div>
+      <p class="tools"><b>Tools</b>C# &middot; .NET &middot; Entity Framework Core &middot; Azure SQL &middot; Azure Functions &middot; Azure DevOps</p>
+      <a class="next" href="ai-in-practice.html"><span>Next</span><b>Shipping a six-month upgrade in two &rarr;</b></a>
+    </div></div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="say">Want to talk payments, AI, or building teams? <a href="https://www.linkedin.com/in/kyleelder1/">Find me on LinkedIn.</a></p>
+    <div class="footer-bottom">
+      <span>Kyle Elder &middot; Southern California</span>
+      <span class="footer-links"><a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="https://www.linkedin.com/in/kyleelder1/">LinkedIn</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,22 +1,16 @@
 # kyle-elder
 
-**Chief Information & AI Officer · Dana Point, California**
+Source for my personal site.
 
-I started as my company’s sole software engineer and went on to lead
-engineering and IT as CTO and later as Chief Information & AI Officer.
-My work spans merchant payments, operational software, and applied AI.
+**Kyle Elder** · Chief Information & AI Officer at US Alliance Group · Southern California
 
-## Selected work
+I joined US Alliance Group in 2018 as its only software developer and have since
+led development, IT, and technology as CTO. Most of my work is in merchant
+payments and, more and more, applied AI.
 
-**Merchant operations.** I led the development of a platform that gave
-underwriting, onboarding, and support teams a shared view of each merchant,
-from the initial application through settlement.
+- `index.html` – home page
+- `work/` – case studies
+- `styles.css` – all styles (fonts are self-hosted in `assets/fonts`, SIL Open Font License)
+- `assets/Kyle-Elder-Executive-Profile.pdf` – one-page profile
 
-**Settlement automation.** I automated the delivery of ACH settlement files
-to our bank, eliminating routine after-hours submissions for our IT director.
-
-**Applied AI.** I directed an AI-assisted upgrade of a legacy lending
-platform. The team completed the work in about two months against an
-original six-month estimate, with no downtime.
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/kyleelder1/)
+[LinkedIn](https://www.linkedin.com/in/kyleelder1/)
